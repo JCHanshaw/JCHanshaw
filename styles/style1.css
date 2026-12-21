@@ -32,12 +32,12 @@ p {
 
 
 h1 {
-  color: rgb(248, 244, 244);  
-  background-color: #297770; /* This is the websites primary color */
-  text-align: center; 
+  color: rgb(#9DABE0);  
+  background-color: #132361; /* This is the websites primary color */
+  text-align: left; 
   margin: 0px auto 50px auto;
   width: 100%;
-  padding: 200px 0px 200px;
+  padding: 200px 10px 100px;
   border: 0px solid rgba(0, 0, 0, 1);
   font-size: 10vw; 
 }
@@ -60,7 +60,7 @@ h3 {
 .bar{
   margin: auto; 
   width: 100% ; 
-  background-color: #297770; /* This is the websites primary color */
+  background-color: #132361; /* This is the websites primary color */
   padding: 0 0 100px 
 }
 
@@ -83,7 +83,7 @@ h3 {
   
   margin: 20px ;
   padding: 50px ; 
-  background-color: #297770; /* This is the websites primary color */
+  background-color: #132361; /* This is the websites primary color */
   cursor:pointer;
   text-decoration: none;
   color: white ; 
@@ -92,7 +92,7 @@ h3 {
   font-size: 30px    
 }
 .button:hover {
-  background-color: #45C2B6; /* makes the links change color when hovered over with mouse*/
+  background-color: #B6A061; /* makes the links change color when hovered over with mouse*/
 }
 
 
@@ -103,6 +103,7 @@ nav /* this will make the nav bar stay at the top of the page when scrolling dow
    position: fixed;
    top: 0px;
    width: 100%; 
+   height: 15% ; 
    z-index: 1000; /* Ensures the nav bar stays on top of other content */
    
 
@@ -112,11 +113,8 @@ nav /* this will make the nav bar stay at the top of the page when scrolling dow
 ul{ /* nav bar styling */
   margin: 0; 
   padding: 0; 
-
   list-style-type: none;  /* Removes default bullet points */
-
-  background-color: #1D514C; /* Sets background color */
-
+  background-color: #132361; /* Sets background color */
   display: flex; 
 
 }
@@ -128,18 +126,18 @@ ul li {
 
 ul li a {
   display: block;
-  color: white;
+  color: #9DABE0;
   padding: 20px 24px;
   text-decoration: none; /* removes underline from links */
 }
 
 ul li a:hover {
-  background-color: #111111; /* makes the links change color when hovered over with mouse*/
+  background-color: #614D13; /* makes the links change color when hovered over with mouse*/
 }
 
 
 ul li a.active {
-  background-color: #45C2B6;
+  background-color: #132361;
 }
 
 
